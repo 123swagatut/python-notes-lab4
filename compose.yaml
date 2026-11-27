@@ -1,0 +1,10 @@
+name: python-notes-lab4
+services:
+  notes:
+    build: .
+    ports:
+      - "127.0.0.1:3005:8000"
+    volumes:
+      - notes-data:/data
+volumes:
+  notes-data:
